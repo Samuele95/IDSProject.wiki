@@ -1,5 +1,3 @@
-# IDSProject
-
 Project for "Ingegneria del Software" exam, bachelor degree in Computer Science, Università degli Studi di Camerino.
 The client application is shipped as a Streamlit application. Server application is intended to be used as a service within a machine. 
 
