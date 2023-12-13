@@ -14,7 +14,7 @@ Sviluppo di una piattaforma ad uso delle imprese e dei clienti, volta a favorire
 ## Servizi forniti
 
 ### Dashboard (Customer - Cashier - Business Owner)
-
+Raggiungibile da ```http://{client}:8501/```. In un container Docker, l'indirizzo IP di default è 0.0.0.0.
 ![Screenshot from 2023-12-13 15-29-05](https://github.com/Samuele95/IDSProject/assets/94041647/4f710ef9-dd99-4466-925c-65cfc3f4abd4)
 
 ## Admin dashboard
