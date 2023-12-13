@@ -1,8 +1,8 @@
 # Docker compose (raccomandato)
 
-Il beta testing di questo progetto nasce per essere eseguito su container Docker, messi in comunicazione tra loro sfruttando l'estensione Docker Compose. Entrambi la parte client e la parte server hanno a disposizione un autonomo Dockerfile attraverso cui avviare l'applicazione con le relative dipendenze.
+Il beta testing di questo progetto nasce per essere eseguito su container Docker, messi in comunicazione tra loro sfruttando l'estensione Docker Compose. Entrambi la parte client e la parte server hanno a disposizione un autonomo ```Dockerfile``` attraverso cui avviare l'applicazione con le relative dipendenze.
 
-L'installazione completa del software (client e server) avviene lanciando il file compose.yaml (con privilegi di amministratore, se necessario) con il comando
+L'installazione completa del software (client e server) avviene lanciando il file ```compose.yaml``` (con privilegi di amministratore, se necessario) con il comando
 
 ```
 docker compose up
