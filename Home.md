@@ -1,3 +1,7 @@
+
+![plplatform](https://github.com/Samuele95/IDSProject/assets/94041647/3e1fdb61-5370-48bb-9f84-de6a46c7b93c)
+
+
 Project for "Ingegneria del Software" exam, bachelor degree in Computer Science, Università degli Studi di Camerino.
 The client application is shipped as a Streamlit application. Server application is intended to be used as a service within a machine. 
 
