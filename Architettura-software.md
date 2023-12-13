@@ -14,3 +14,10 @@ Architettura web a tre livelli su REST-API:
 
 ### Diagramma delle classi completo
 ![proj](https://github.com/Samuele95/IDSProject/assets/94041647/80e8404b-1807-4b0b-a3b8-a826e54f3f03)
+
+### Design patterns
+Durante lo sviluppo, sono stati adottati i seguenti design patterns:
+* Abstract factory: per la generazione delle dashboard;
+* Decorator: per la personalizzazione degli elementi della GUI;
+* Bridge: per il disaccoppiamento, nell'applicazione client, tra il servizio di accesso alla API lato server e la rappresentazione dei dati ottenuti con elementi della GUI;
+* Facade: per fornire una interfaccia di accesso comune ai servizi API lato server
