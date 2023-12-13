@@ -1,8 +1,10 @@
-## Programming language
-Python programming language has been chosen as the main programming language of this project due to its dynamic typing and code readability features. In order to speed-up development processes, several ready-to-use frameworks have been used for both server and client side of the project
+## Linguaggio di programmazione
+Il linguaggio di programmazione Python è stato scelto come linguaggio di programmazione principale di questo progetto grazie alle sue caratteristiche di digitazione dinamica e leggibilità del codice. Per velocizzare i processi di sviluppo sono stati utilizzati diversi framework pronti all'uso sia per il lato server che per quello client del progetto
 
-## Server side development
-Django web framework; Django REST Framework for API building; Drf-spectacular for Swagger-UI API documentation.
+## Tecnologie di sviluppo lato server
+* Django web framework;
+* Django REST Framework for API building;
+* Drf-spectacular per la documentazione Swagger-UI API.
 
-## Client side development
-Front-end has been developed as a Streamlit application
+## Tecnologie di sviluppo lato client
+Streamlit application e librerie associate
