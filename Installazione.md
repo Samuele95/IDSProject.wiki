@@ -7,6 +7,7 @@ L'installazione completa del software (client e server) avviene lanciando il fil
 ```
 docker compose up
 ```
+Ad installazione completata, verranno avviati i servizi client e server su due container raggiungibili tramite l'indirizzo IP 0.0.0.0 e le porte 8000 (applicazione server) e 8501 (applicazione client). Fare riferimento alla home del Wiki per l'elenco degli endpoint accessibili.
 
 # Installazione manuale (con pip)
 ## Server
