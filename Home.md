@@ -13,10 +13,10 @@ Sviluppo di una piattaforma ad uso delle imprese e dei clienti, volta a favorire
 
 ## Servizi forniti
 
-### Customer dashboard
-### Cashier dashboard
-### Business Owner dashboard
-### Admin dashboard 
+### Dashboard (Customer - Cashier - Business Owner)
+
+![Screenshot from 2023-12-13 15-29-05](https://github.com/Samuele95/IDSProject/assets/94041647/4f710ef9-dd99-4466-925c-65cfc3f4abd4)
+
 
 Raggiungibile da ```http://{server}:8000/admin/```
 Profilo admin di default:
