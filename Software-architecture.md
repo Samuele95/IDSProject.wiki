@@ -1,8 +1,8 @@
-Traditional web application architecture with a REST approach which includes:
+Architettura web a tre livelli su REST-API:
 
-* Data tier: Data persistence service on relational databases;
-* Logic tier: CRUD functionality on data according to a language-agnostic REST-API interface, validation of data entered into the system (pre-conditions), computation of data independent of the information provided at client level post-conditions);
-* Presentation tier: Interaction service with the API provided at server level, with stateless mode or without context storage between client and server, in order to facilitate decoupling between the two components which must enjoy operational autonomy.
+### Server
+* Data tier: Servizio di persistenza dei dati su database relazionale;
+* Logic tier: Funzionalità CRUD sui dati tramite una interfaccia REST-API; validazione dei dati inseriti nel sistema (pre-condizioni), computazione dei dati in maniera indipendente dai valori e dalle informazioni fornite dall'utente tramite il lato client (post-condizioni); 
 
-Data tier and logic tier are the components of the Server-side of the application.
-Presentation tier, together with a specific API client, are the components of the Client-side of the application.
+### Client
+* Presentation tier: Servizio di interazione con le API fornite a livello server, in modalità "stateless" o con assenza di memorizzazione di stato tra client e server. Lo scopo è di facilitare il disaccopiamento tra i due componenti, di modo che godano di autonomia operativa.
