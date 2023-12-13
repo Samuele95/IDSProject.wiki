@@ -14,8 +14,14 @@ Sviluppo di una piattaforma ad uso delle imprese e dei clienti, volta a favorire
 ## Servizi forniti
 
 ### Dashboard (Customer - Cashier - Business Owner)
-Raggiungibile da ```http://{client}:8501/```. In un container Docker, l'indirizzo IP di default è 0.0.0.0.
+Raggiungibile da ```http://{client}:8501/```. In un container Docker, l'indirizzo IP di default è 0.0.0.0. 
+
+
 ![Screenshot from 2023-12-13 15-29-05](https://github.com/Samuele95/IDSProject/assets/94041647/4f710ef9-dd99-4466-925c-65cfc3f4abd4)
+
+Di seguito una lista degli utenti già presenti nel database di testing. La password per l'accesso è lo stesso nome, con l'iniziale minuscola (es. Username: Gianni93, Password: gianni93).
+
+<img src="https://github.com/Samuele95/IDSProject/assets/94041647/df31e0a0-9d50-4869-ad96-6b3bc0ee9e1b" width=150 img>
 
 ## Admin dashboard
 Raggiungibile da ```http://{server}:8000/admin/```
@@ -24,6 +30,11 @@ Profilo admin di default:
 - password: admin
 
 ![Screenshot from 2023-12-13 14-54-27](https://github.com/Samuele95/IDSProject/assets/94041647/be1cca95-8b68-4e76-b92e-2736f55531a8)
+
+## Django REST Framework API Documentation
+Raggiungibile da ```http://{server}:8000/```
+
+![Screenshot from 2023-12-13 17-32-43](https://github.com/Samuele95/IDSProject/assets/94041647/a944c73f-c77c-43a3-989a-f2552e843a52)
 
 
 ### Swagger-UI API Documentation 
