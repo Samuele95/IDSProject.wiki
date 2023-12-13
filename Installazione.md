@@ -7,7 +7,11 @@ L'installazione completa del software (client e server) avviene lanciando il fil
 ```
 docker compose up
 ```
-Ad installazione completata, verranno avviati i servizi client e server su due container raggiungibili tramite l'indirizzo IP ```0.0.0.0``` e le porte ```8000``` (applicazione server) e ```8501``` (applicazione client). Fare riferimento alla home del Wiki per l'elenco degli endpoint accessibili.
+Ad installazione completata, verranno avviati i servizi client e server su due container raggiungibili tramite l'indirizzo IP ```0.0.0.0``` e le porte ```8000``` (applicazione server) e ```8501``` (applicazione client). Fare riferimento alla home del Wiki per l'elenco degli endpoint accessibili. 
+
+Di seguito una lista degli utenti già presenti nel database di testing. La password per l'accesso è lo stesso nome, con l'iniziale minuscola (es. Username: Gianni93, Password: gianni93).
+
+<img src="https://github.com/Samuele95/IDSProject/assets/94041647/df31e0a0-9d50-4869-ad96-6b3bc0ee9e1b" width=150 img>
 
 # Installazione manuale (con pip)
 ## Server
